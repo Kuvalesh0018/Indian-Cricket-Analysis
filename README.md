@@ -6,7 +6,7 @@ This project focuses on analyzing Indian Premier League (IPL) match data using *
 
 The repository contains the following files:
 
-| File | Description |
+| File Extension | Description |
 |---|---|
 | `.csv` | Raw IPL dataset containing the original match records before cleaning. |
 | `.xlsx` | Cleaned dataset prepared using Microsoft Excel. |
@@ -40,3 +40,26 @@ The dashboards include interactive slicers and visualizations to help users expl
 - Microsoft Power BI
 - DAX (Data Analysis Expressions)
 - CSV and Excel datasets
+
+## Power BI Dashboards
+
+The project contains three interactive Power BI dashboards:
+
+### 1. Tournament Analysis Dashboard
+
+Provides an overview of IPL seasons, teams, match results, and tournament statistics.
+
+![Tournament Analysis Dashboard](Screenshot%202026-12-21%20103020.png)
+
+### 2. Match Analysis Dashboard
+
+Focuses on match outcomes, toss decisions, team comparisons, and head-to-head performance.
+
+![Match Analysis Dashboard](Screenshot%202026-12-21%20103036.png)
+
+### 3. Player and Venue Analysis Dashboard
+
+Analyzes Player of the Match awards, venue statistics, and city-wise match distribution.
+
+![Player and Venue Analysis Dashboard](Screenshot%202026-12-21%20103051.png)
+
